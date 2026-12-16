@@ -13,7 +13,7 @@ from pathlib import Path
 
 PREDICTION = (
     "In 2030, my fridge will text me a photo of the one sad lemon "
-    "inside and ask if we're okay."
+    "inside and ask how I'm holding up."
 )
 
 
